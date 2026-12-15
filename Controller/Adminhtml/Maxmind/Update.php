@@ -7,11 +7,12 @@
 namespace Magefan\GeoIp\Controller\Adminhtml\Maxmind;
 
 use Magento\Framework\Controller\ResultFactory;
+use Magento\Framework\App\Action\HttpPostActionInterface;
 
 /**
  * Downloads the latest MaxMind GeoIP database on admin request.
  */
-class Update extends \Magento\Backend\App\Action
+class Update extends \Magento\Backend\App\Action implements HttpPostActionInterface
 {
     /**
      * Authorization level of a basic admin session
