@@ -6,7 +6,7 @@
 ?>
 
 <div class="pp-buttons-container">
-    <button type="button" onclick="window.location='<?= $block->getUrl('mfgeoip/maxmind/update') ?>'">
+    <button type="button" onclick="require(['mage/dataPost'], function (dataPost) { dataPost().postData({action: '<?= $block->escapeJs($block->getUrl('mfgeoip/maxmind/update')) ?>', data: {form_key: window.FORM_KEY}}); });">
         <span><span><span><?= $block->escapeHtml(__('Update MaxMind GeoIP Database Now')); ?></span></span></span>
     </button>
 </div>
